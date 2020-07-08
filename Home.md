@@ -1,1 +1,1 @@
-[Coding guidelines](#Coding-guidelines)
+[Coding guidelines](Coding-guidelines)
