@@ -1,0 +1,1 @@
+Database [ER Diagram](https://github.com/ProgrammingBuddies/programmingbuddies-api/blob/readme/resources/PB_API%20-%20DB%20-%20ER%20Diagram.png)
