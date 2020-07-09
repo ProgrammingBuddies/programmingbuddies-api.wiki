@@ -1,2 +1,2 @@
 - [Coding guidelines](Coding-guidelines)
-- [Database](Databse)
+- [Database](Database)
